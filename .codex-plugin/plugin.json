@@ -7,7 +7,7 @@
   },
   "homepage": "https://keepindex.ing",
   "repository": "https://github.com/panmorphic/keepindex",
-  "license": "Apache-2.0",
+  "license": "LicenseRef-Panmorphic-1.0",
   "keywords": [
     "search",
     "local-first",

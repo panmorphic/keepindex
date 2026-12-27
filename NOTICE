@@ -1,2 +1,15 @@
 KeepIndex
 Copyright 2026 Anthony Kougkas
+
+KeepIndex is licensed under the Panmorphic License 1.0 in the LICENSE file,
+which is the Apache License, Version 2.0 with Additional Conditions, including
+the Commons Clause License Condition v1.0 (Software: KeepIndex; License: Apache
+License, Version 2.0, with these Additional Conditions; Licensor: Anthony
+Kougkas).
+
+searxng/google.py is a modified file from SearXNG. It stays under the GNU Affero
+General Public License, version 3 or later, and runs only inside the separate
+SearXNG container.
+
+website/keepindexing is built on the Lumos framework, Copyright 2026 Timothy
+Ricks, under the MIT License in website/keepindexing/LICENSE.

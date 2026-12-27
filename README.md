@@ -256,6 +256,10 @@ To cite KeepIndex in your work, use GitHub's **Cite this repository** button on 
 
 ## License
 
-Copyright 2026 Anthony Kougkas. Licensed under Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+KeepIndex is source-available under the [Panmorphic License 1.0](LICENSE), the Apache License 2.0 with additional conditions.
+It is free for individuals, for organizations with fewer than 100 people and less than 1,000,000 US dollars in yearly revenue,
+and for noncommercial research and teaching. Other use needs a separate license, and nobody may sell it.
+
+Copyright 2026 Anthony Kougkas; see [NOTICE](NOTICE).
 
 Part of Panmorphic. Questions: contact@pancode.dev

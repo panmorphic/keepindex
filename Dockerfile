@@ -20,7 +20,7 @@ LABEL org.opencontainers.image.title="KeepIndex" \
       org.opencontainers.image.source="https://github.com/panmorphic/keepindex" \
       org.opencontainers.image.url="https://keepindex.ing" \
       org.opencontainers.image.version="1.4.1" \
-      org.opencontainers.image.licenses="Apache-2.0"
+      org.opencontainers.image.licenses="LicenseRef-Panmorphic-1.0"
 
 # Local document extraction remains useful in the container: PDF extraction
 # uses Poppler and the remaining supported document formats use Pandoc.
