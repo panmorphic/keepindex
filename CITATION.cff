@@ -19,7 +19,7 @@ contact:
 repository-code: "https://github.com/panmorphic/keepindex"
 url: "https://keepindex.ing/"
 license-url: "https://github.com/panmorphic/keepindex/blob/main/LICENSE"
-version: "1.4.2"
+version: "1.4.3"
 date-released: "2026-12-27"
 keywords:
   - "private search"

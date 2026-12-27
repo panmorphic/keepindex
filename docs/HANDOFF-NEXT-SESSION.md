@@ -1,6 +1,6 @@
 # KeepIndex handoff
 
-Updated December 27, 2026, for v1.4.2 on `main` in `panmorphic/keepindex`.
+Updated December 27, 2026, for v1.4.3 on `main` in `panmorphic/keepindex`.
 
 ## Read first
 
@@ -10,6 +10,7 @@ Updated December 27, 2026, for v1.4.2 on `main` in `panmorphic/keepindex`.
 
 ## Current state
 
+- v1.4.3 puts the skill's trigger phrases where PanCode reads them. See [Release notes v1.4.3](RELEASE-NOTES-1.4.3.md).
 - v1.4.2 moves KeepIndex to the Panmorphic License 1.0, reports an empty model answer and builds an image that does not depend on checkout permissions. See [Release notes v1.4.2](RELEASE-NOTES-1.4.2.md).
 - v1.4.1 fixes local search for short technical terms and plain questions, and starts no provider after the request deadline. See [Release notes v1.4.1](RELEASE-NOTES-1.4.1.md).
 - v1.4.0 numbers `keepindex_read` lines, reports editor-accurate line ranges, bounds every search attempt by its deadline so an unreachable host no longer hangs a question, and fixes `keepidx doctor` for a degraded instance. See [Release notes v1.4.0](RELEASE-NOTES-1.4.0.md).
