@@ -1,12 +1,8 @@
 ---
 name: keepindex-grounded-search
 description: "Answers questions about the user's own notes, Obsidian vaults, documents and saved Collections by searching their local KeepIndex through the keepindex MCP server, reading each hit before using it, and citing file and lines or URL. Not for general web research unless the user asks to include the web."
-triggers:
-  - search my notes
-  - what does my vault say about
-  - find it in my documents
-  - what did I save about
-  - check my keepindex
+metadata:
+  pancode-triggers: "search my notes; what does my vault say about; find it in my documents; what did I save about; check my keepindex"
 ---
 
 # Grounded search in KeepIndex
