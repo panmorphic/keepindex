@@ -19,7 +19,7 @@ LABEL org.opencontainers.image.title="KeepIndex" \
       org.opencontainers.image.description="Private search on your computer. Your choice of AI." \
       org.opencontainers.image.source="https://github.com/panmorphic/keepindex" \
       org.opencontainers.image.url="https://keepindex.ing" \
-      org.opencontainers.image.version="1.4.1" \
+      org.opencontainers.image.version="1.4.2" \
       org.opencontainers.image.licenses="LicenseRef-Panmorphic-1.0"
 
 # Local document extraction remains useful in the container: PDF extraction
